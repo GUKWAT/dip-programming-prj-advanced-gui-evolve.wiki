@@ -25,6 +25,7 @@ Activate the virtual environment using this command
 `pip install requirements.txt file
 `
 ## 6. Navigate to the App directory
+Go to your app directory
 
 `cd app`
 
