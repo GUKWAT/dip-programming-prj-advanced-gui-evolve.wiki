@@ -50,7 +50,13 @@ http://localhost:5000
 ```
 
 ## 9. App Settings Configuration
-When is running go to the settings and find the path of the tessaract you installed on your local machine
-choose the path to your preferred IDE where the captured code can be opened in your local IDE
+Open the OcrRoo settings to:
+-Create your username
+-Add your OpenAi api key
+```bash
+https://platform.openai.com/account/api-keys
+```
+-Open the OcrRoo settings and find the path of the tessaract you installed on your local machine
+-Choose the path to your preferred IDE where the captured code can be opened in your local IDE
 
 
