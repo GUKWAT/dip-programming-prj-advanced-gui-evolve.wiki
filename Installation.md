@@ -30,6 +30,7 @@ Go to your app directory
 `cd app`
 
 ## 8. Run the Application
+Run the project on your local machine
 
 `debug app --run`
 
