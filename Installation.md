@@ -34,7 +34,7 @@ Activate the virtual environment using this command
 
 ## 5. Install all Dependencies
 ```bash
-pip install requirements.txt file
+pip install requirements
 ```
 ## 6. Navigate to the App directory
 Click on the app file or
