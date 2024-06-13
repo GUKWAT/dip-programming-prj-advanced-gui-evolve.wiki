@@ -22,6 +22,8 @@ cd dip-programming-prj-advanced-gui-evolve.git
 ```
 
 ## 4. Create a virtual environment 
+
+Windows 
 ```bash
 python -m venv venv
 ```
@@ -31,16 +33,31 @@ Activate the virtual environment using this command
 ```bash
 .\venv\Scripts\activate
 ```
+Mac OS and Linux
+```bash
+python3 -m venv./venv # create virtual environment
+source venv/bin/activate # activate virtual
+```
 
 ## 5. Install all Dependencies
 ```bash
-pip install requirements
+pip install -r requirements.txt
 ```
 ## 6. Navigate to the App directory
 Click on the app file or
 
 ```bash
 cd app
+```
+## 7. Generate a config file by using the following commands
+```
+bash
+copy config.example.ini config.ini
+```
+or CP
+
+```bash
+cp config.example.ini config.ini
 ```
 
 ## 8. Run the Application
