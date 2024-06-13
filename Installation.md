@@ -7,32 +7,35 @@
 
 * `https://github.com/NM-TAFE/dip-programming-prj-advanced-gui-evolve.git`
 
+## 3. Install Tesseract
+Use this link to download the latest Tesseract and install it in your local machine
+`https://github.com/UB-Mannheim/tesseract/wiki`
+
 ## 3. Navigate to the project directory
 navigate to the project directory in your terminal
-* `cd` 
+* `cd dip-programming-prj-advanced-gui-evolve.git` 
 ## 4. Create a virtual environment 
 `python -m venv venv
 `
-
+Activate the virtual environment using this command
 `.\venv\Scripts\activate
 `
-After you have created a virtual environment you need to activate it
-
 
 ## 5. Install all Dependencies
-
-
+`pip install requirements.txt file
+`
 ## 6. Navigate to the App directory
 
-
-## 7. Install Tessaract
-Use this link to download the lastest Tesseract and install it in your local machine
-`https://github.com/UB-Mannheim/tesseract/wiki`
-
-
-
+`cd app`
 
 ## 8. Run the Application
 
-## 9. App Settings Configuration
+`debug app --run`
 
+## 9. App Settings Configuration
+Configuration Variables
+To use the project, add the following configuration variables to your config.ini file:
+
+openai_api_key: API key for OpenAI
+tesseract_executable: Path to Tesseract OCR executable
+ide_executable: Path to preferred IDE executable
