@@ -5,7 +5,9 @@
 ## 2. Clone the project locally
 * Clone your fork by copying its url and clone it in on local machine using the command-line terminal 
 
-* `https://github.com/NM-TAFE/dip-programming-prj-advanced-gui-evolve.git`
+`
+git clone https://github.com/NM-TAFE/dip-programming-prj-advanced-gui-evolve.git
+`
 
 ## 3. Install Tesseract
 Use this link to download the latest Tesseract and install it in your local machine
@@ -14,6 +16,7 @@ Use this link to download the latest Tesseract and install it in your local mach
 ## 3. Navigate to the project directory
 navigate to the project directory in your terminal
 * `cd dip-programming-prj-advanced-gui-evolve.git` 
+
 ## 4. Create a virtual environment 
 `python -m venv venv
 `
@@ -30,14 +33,12 @@ Go to your app directory
 `cd app`
 
 ## 8. Run the Application
-Run the project on your local machine
+Run the project on your local machine and click on the link that shows up in your terminal
 
 `debug app --run`
 
 ## 9. App Settings Configuration
-Configuration Variables
-To use the project, add the following configuration variables to your config.ini file:
+When is running go to the settings and find the path of the tessaract you installed on your local machine
+choose the path to your preferred IDE where the captured code can be opened in your local IDE
 
-openai_api_key: API key for OpenAI
-tesseract_executable: Path to Tesseract OCR executable
-ide_executable: Path to preferred IDE executable
+
