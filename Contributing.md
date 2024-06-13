@@ -52,5 +52,5 @@ This project is licensed under the [Creative Commons Zero v1.0 Universal](LICENS
 
 Before contributing check this link for the style guide for this project which includes Code lay-out, Comments, Docstrings and naming conversions
 
-- Project STYLE_GUIDE
+- [Project STYLE_GUIDE](https://github.com/GUKWAT/dip-programming-prj-advanced-gui-evolve/blob/main/STYLE_GUIDE.md)
 - PEP 8 – Style Guide for Python Code | peps.python.org
