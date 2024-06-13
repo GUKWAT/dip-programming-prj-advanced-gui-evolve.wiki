@@ -10,7 +10,7 @@ Make sure you understand the contribution guidelines before contributing to this
 
 
 ## Installation
-Check the step-by-step installation guidelines for this project are here [Installation](https://github.com/GUKWAT/dip-programming-prj-advanced-gui-evolve/wiki/Installation-Guide)
+Check the step-by-step installation guidelines for this project are here [Installation]https://github.com/GUKWAT/dip-programming-prj-advanced-gui-evolve/wiki/Installation
 
 
 ## Style Guide
